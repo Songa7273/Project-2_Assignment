@@ -1,0 +1,64 @@
+# Compiled executables
+*.exe
+*.out
+project1
+project2
+project3
+
+# Object files
+*.o
+*.obj
+
+# Compiled libraries
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Compiler-specific files
+*.pdb
+*.ilk
+*.map
+
+# Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+
+# Code::Blocks
+*.cbp
+*.depend
+*.layout
+
+# Eclipse
+.cproject
+.project
+.settings/
+
+# Debug files
+*.dSYM/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Editor backups
+*.bak
+*.orig
+
+# Core dumps
+core
+core.*
+vgcore.*
+
+# Valgrind output
+*.valgrind
